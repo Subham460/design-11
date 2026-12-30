@@ -1,0 +1,20 @@
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies (the committed site does not need them at runtime)
+node_modules/
+
+# Local QA artefacts
+qa-output/
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+
+# Local environment (never part of the site)
+.config/
+sample_data/
+.env
+.env.*

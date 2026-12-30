@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://subham460.github.io/design-11/sitemap.xml

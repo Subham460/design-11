@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of two pharmacists standing side by side in white coats">
+  <rect width="400" height="300" fill="#fdfbe4"/>
+  <!-- backdrop panel -->
+  <rect x="34" y="30" width="332" height="214" fill="#64d5ff" stroke="#211d1c" stroke-width="3"/>
+  <path d="M34 244h332v26H34z" fill="#211d1c"/>
+  <!-- shelf motif in backdrop -->
+  <g stroke="#211d1c" stroke-width="2.5" fill="none">
+    <path d="M58 62h60v34H58zM66 70h44v26H66z"/>
+    <path d="M282 62h60v34h-60zM290 70h44v26h-44z"/>
+  </g>
+  <rect x="78" y="80" width="8" height="8" fill="#ffc500"/>
+  <rect x="314" y="80" width="8" height="8" fill="#ffc500"/>
+
+  <!-- pharmacist 1 (left, shorter hair) -->
+  <g>
+    <!-- shoulders / coat -->
+    <path d="M100 246c0-44 14-76 46-82h30c32 6 46 38 46 82z" fill="#ffffff" stroke="#211d1c" stroke-width="3"/>
+    <!-- neck -->
+    <path d="M143 152h36v24h-36z" fill="#e8b48e" stroke="#211d1c" stroke-width="3"/>
+    <!-- V collar -->
+    <path d="M143 162l18 40 18-40" fill="#fdfcf3" stroke="#211d1c" stroke-width="3"/>
+    <!-- lapels -->
+    <path d="M143 160l-10 22 16 14M179 160l10 22-16 14" fill="none" stroke="#211d1c" stroke-width="3"/>
+    <!-- head -->
+    <rect x="130" y="90" width="62" height="68" rx="30" fill="#e8b48e" stroke="#211d1c" stroke-width="3"/>
+    <!-- hair -->
+    <path d="M128 122c-4-30 10-46 34-46s38 16 34 46c-6-14-16-22-34-22s-30 8-34 22z" fill="#211d1c"/>
+    <path d="M160 80c14 0 26 6 32 18" fill="none" stroke="#211d1c" stroke-width="3"/>
+    <!-- face -->
+    <circle cx="148" cy="124" r="3.4" fill="#211d1c"/>
+    <circle cx="172" cy="124" r="3.4" fill="#211d1c"/>
+    <path d="M151 140c6 5 14 5 20 0" fill="none" stroke="#211d1c" stroke-width="3" stroke-linecap="round"/>
+    <!-- yellow pocket / badge -->
+    <rect x="108" y="200" width="22" height="16" fill="#ffc500" stroke="#211d1c" stroke-width="2.5"/>
+    <path d="M112 208h14" stroke="#211d1c" stroke-width="2.5"/>
+    <!-- stethoscope hint -->
+    <path d="M186 176c14 4 16 22 4 30" fill="none" stroke="#211d1c" stroke-width="3"/>
+    <circle cx="188" cy="210" r="6" fill="#ffc500" stroke="#211d1c" stroke-width="2.5"/>
+  </g>
+
+  <!-- pharmacist 2 (right, taller, hair bun / beard) -->
+  <g>
+    <path d="M222 246c0-46 12-80 44-86h30c32 6 46 40 46 86z" fill="#ffffff" stroke="#211d1c" stroke-width="3"/>
+    <path d="M263 148h36v24h-36z" fill="#c98d62" stroke="#211d1c" stroke-width="3"/>
+    <path d="M263 158l18 40 18-40" fill="#fdfcf3" stroke="#211d1c" stroke-width="3"/>
+    <path d="M263 156l-10 22 16 14M299 156l10 22-16 14" fill="none" stroke="#211d1c" stroke-width="3"/>
+    <!-- head -->
+    <rect x="250" y="84" width="62" height="68" rx="30" fill="#c98d62" stroke="#211d1c" stroke-width="3"/>
+    <!-- hair cap -->
+    <path d="M248 116c-4-30 10-46 33-46s37 16 33 46c-8-16-18-22-33-22s-25 6-33 22z" fill="#211d1c"/>
+    <!-- beard -->
+    <path d="M256 134c4 16 16 26 25 26s21-10 25-26c-2 22-10 36-25 36s-23-14-25-36z" fill="#211d1c"/>
+    <!-- face -->
+    <circle cx="268" cy="118" r="3.4" fill="#211d1c"/>
+    <circle cx="294" cy="118" r="3.4" fill="#211d1c"/>
+    <path d="M273 138c4 3 12 3 16 0" fill="none" stroke="#fdfcf3" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- badge -->
+    <rect x="314" y="196" width="22" height="16" fill="#ffc500" stroke="#211d1c" stroke-width="2.5"/>
+    <path d="M318 204h14" stroke="#211d1c" stroke-width="2.5"/>
+    <!-- clipboard / tablet held -->
+    <rect x="236" y="196" width="34" height="44" fill="#fdfcf3" stroke="#211d1c" stroke-width="3"/>
+    <path d="M243 208h20M243 216h20M243 224h13" stroke="#211d1c" stroke-width="2.4"/>
+    <path d="M262 232l8 8" stroke="#211d1c" stroke-width="3"/>
+  </g>
+
+  <!-- foreground counter edge -->
+  <path d="M0 270h400v30H0z" fill="#ffffff" stroke="#211d1c" stroke-width="3"/>
+  <path d="M0 270h400" stroke="#211d1c" stroke-width="3"/>
+  <rect x="34" y="278" width="76" height="8" fill="#ffc500"/>
+  <rect x="290" y="278" width="76" height="8" fill="#211d1c"/>
+</svg>
